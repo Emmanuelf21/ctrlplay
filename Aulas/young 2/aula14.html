@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ctrl+Play</title>
+    <!-- EVENTO DE ONLOAD -->
+    <script type="text/javascript">
+      // evento de janelas
+      function mensagem() {
+        var tempo = new Date();
+        document.write(
+          "Bem-vindo! A página carregou às " +
+            tempo.getHours() +
+            ":" +
+            tempo.getMinutes() +
+            ":" +
+            tempo.getSeconds(),
+        ); //pega os valores de hora, minuto e segundo
+      }
+    </script>
+  </head>
+
+  <body onload="mensagem()">
+    <!--Ao carregar a página ativa a função mensagem-->
+    <script>
+      // FUNÇÕES
+      function areaDoRetangulo(largura, comprimento) {
+        var area = largura * comprimento;
+        document.write(area);
+      }
+
+      function areaDoQuadrado(lado) {
+        lado = parseInt(lado);
+        var area = lado ** 2;
+        return area;
+      }
+
+      areaDoRetangulo(5, 10);
+      document.write(
+        "<br>" +
+          "\nA área do quadrado é: " +
+          areaDoQuadrado(5) +
+          " centímetros quadrados!",
+      );
+
+      var quadradoPrograma = areaDoQuadrado(20);
+      var quadradoVisitante = areaDoQuadrado(
+        prompt("Digite um lado do seu quadrado"),
+      );
+
+      document.write(
+        "<br>" +
+          "A diferença entre as áreas dos quadrados é: " +
+          (quadradoPrograma - quadradoVisitante) +
+          " centímetros quadrados!",
+      );
+
+      // ------------------------------------------------------------------------------
+
+      // EVENTOS
+      //evento de click aciona esta função
+      function mensagemQuadrado() {
+        alert("Você clicou no quadrado!");
+      }
+
+      //evento de tecla pressionada aciona esta função
+      function teclaPressionada(event) {
+        var x = event.key; //armazena a tecla pressionada
+        document.getElementById("texto").innerHTML = "tecla pressionada: " + x;
+      }
+
+      // ------------------------------------------------------------------------------
+
+      // ALTERANDO ELEMENTOS DO HTML
+
+      function historiaGuerreiro() {
+        document.getElementById("historia").innerHTML =
+          "Era uma vez um nobre guerreiro da Programação...";
+      }
+      function historiaMago() {
+        document.getElementById("historia").innerHTML =
+          "Era uma vez um poderoso Mago da Robótica...";
+      }
+    </script>
+
+    <!-- EVENTOS -->
+    <!-- evento de click do mouse -->
+    <div onclick="mensagemQuadrado()" style="background: green; width: 100px">
+      Quadrado
+    </div>
+
+    <!-- evento de teclado -->
+    <input type="text" onkeydown="alert('uma tecla foi pressionada!')" />
+
+    <!-- evento de teclado com função -->
+    <input type="text" size="40" onkeydown="teclaPressionada(event)" />
+    <p id="texto"></p>
+
+    <!-- ---------------------------------------------------------------------------------- -->
+
+    <!-- ALTERANDO ELEMENTOS DO HTML -->
+
+    <h2>Escolha o personagem da História</h2>
+    <img onclick="historiaGuerreiro()" src="#" />
+    <img onclick="historiaMago()" src="#" />
+    <p id="historia"></p>
+  </body>
+</html>

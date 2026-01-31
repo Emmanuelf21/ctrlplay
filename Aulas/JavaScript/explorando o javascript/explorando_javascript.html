@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="explorando_javascript.js">
+    </script>
+    <script>
+var numero = 0;
+var resultado = 0;
+
+while (numero != -1) {
+    numero = parseInt(prompt("Digite um número (-1 para sair)"));
+    if (numero != -1 && !isNaN(numero)) {
+        resultado += numero;
+    }
+}
+
+document.write("Resultado: " + resultado + "<br><br>");
+
+document.writeln("<table border='1'>");
+for (var i = 0; i < 5; i++) {
+    document.writeln("<tr>");
+    document.writeln("<td>Linha " + (i + 1) + "</td>");
+    document.writeln("</tr>");
+}
+document.writeln("</table>");
+</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Este e o conteudo do arquivo.
+Vamos aprender a ler e escrever arquivos com Python!

@@ -1,0 +1,60 @@
+table h2{
+    color: orange;
+}
+
+div >  p {
+    background-color: blue;
+}
+
+#proximoparagrafo + p{
+        font-size: 1.5em;
+}
+
+div ~ p{
+    background-color: green;
+}
+
+img:hover{
+    filter: grayscale(100%)
+}
+
+p::first-letter {font-size: 4em;}
+
+tr:nth-child(3){
+    background-color: green;
+}
+
+tr:nth-child(even){
+    background-color: orange;
+    color: black;
+}
+
+tr:nth-child(odd){
+    background-color: blue;
+    color: white;
+}
+
+li:nth-child(2){
+    color: #ff0000;
+}
+
+li:nth-child(odd){
+    color: green;
+}
+
+/*Combinador	Relação que representa	Símbolo
+Descendente	Qualquer neto, bisneto, etc.	(espaço)
+Filho direto	Apenas o filho	>
+Irmão adjacente	Só o irmão que vem logo em seguida	+
+Irmão geral	Todos os irmãos mais novos	~
+Pseudo-classe	a:hover	Quando o mouse passa por cima de um link
+Pseudo-classe	input:focus	Quando o campo está ativo (selecionado)
+Pseudo-classe	a:visited	Link já visitado pelo usuário
+Pseudo-elemento	p::first-line	Estiliza só a primeira linha do parágrafo
+Pseudo-elemento	div::before	Adiciona conteúdo antes do elemento
+Pseudo-elemento	div::after	Adiciona conteúdo depois do elemento
+:hover	Muda estilo com o mouse em cima	button:hover
+::first-letter	Estiliza a primeira letra	p::first-letter
+:nth-child()	Seleciona filhos com base na ordem	tr:nth-child(2)
+even = linhas pares (2, 4, 6...)
+odd = linhas ímpares (1, 3, 5...)

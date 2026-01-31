@@ -1,0 +1,37 @@
+/*
+px	20px	Tamanho fixo
+em	1.5em	Tamanho relativo ao padrão
+%	50%	Proporcional ao espaço externo
+#hex	#ff0000	Cor em código hexadecimal
+rgb()	rgb(0,0,255)	Cor com valores de luz
+nome da cor	orange	Cor em texto */
+h1,h2,h3{
+    font-family: Comic Sans MS;
+}
+
+.italicolinha{
+    font-style: italic;
+    border-bottom: solid;
+}
+
+#destaque{
+    font-weight: bold;
+    font-style: italic;
+    color: orange;
+}
+
+#idum{
+    background: blue;
+}
+
+#iddois{
+    background: yellow;
+}
+
+#idtres{
+    background: green;
+}
+
+#idquatro{
+    background: orange;
+}

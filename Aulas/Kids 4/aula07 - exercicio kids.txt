@@ -1,0 +1,51 @@
+-- trocando a cor de um bloco
+game.Workspace.ObbyStructure.Part1.BrickColor=BrickColor.new("Hot pink")
+
+--trocando a cor de uma armadilha
+game.Workspace.TrapParts.TrapPart.BrickColor=BrickColor.new("Navy blue")
+
+-- define um array local com todas as parts que estão dentro 
+-- de um ObbyStructure através da função GetChildren
+local Parts = game.Workspace.ObbyStructure:GetChildren()
+
+-- inicia um loop for que tem como limite o tamanho
+-- do array, retornando em #Parts
+for contador = 1, #Parts do
+	-- cria uma variavel local dentro do for
+	-- que recebe apenas um objeto dentro do array
+	
+	local part = Parts[contador]
+	
+	-- acessa o componente BrickColor e o altera
+	part.BrickColor = BrickColor.new("Lavender")
+end
+
+local StructureParts = game.Workspace.ObbyStructure:GetChildren()
+local KillParts = game.Workspace.TrapParts:GetChildren()
+local ConveyorsParts = game.Workspace.Conveyors:GetChildren()
+local CheckpointsParts = game.Workspace.Checkpoints:GetChildren()
+
+-- STRUCTURE PARTS
+for sContador = 1, #StructureParts do
+	local structurepart = StructureParts[sContador]
+	structurepart.BrickColor = BrickColor.new("Lavender")
+end
+
+--KILL PARTS
+for kContador=1, #KillParts do
+	local killpart = KillParts[kContador]
+	killpart.BrickColor = BrickColor.new("Hot pink")
+end
+
+-- CONVEYORS PARTS
+for cContador = 1, #ConveyorsParts do
+	local conveyorPart = ConveyorsParts[cContador]
+	conveyorPart.BrickColor = BrickColor.new("Bright blue")
+end
+
+-- CHECKPOINT PARTS
+for cpContador = 1, #CheckpointsParts do
+	local cpPart = CheckpointsParts[cpContador]
+	cpPart.BrickColor = BrickColor.new("Bright green")
+	cpPart.Material = Enum.Material.Neon
+end

@@ -1,0 +1,6 @@
+Cliente: vou bem e voce
+ChatBot: Eu também. Você gosta de filmes?
+Cliente: Eu gosto muito!
+ChatBot: Qual?
+Cliente: DeadPoll 2
+Chatbot: Legal!
